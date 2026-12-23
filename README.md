@@ -1,1 +1,9 @@
-# group-trading-platform
+# Empty Repo. 
+
+Description of what it will cover:
+1. Intgeration: All these demat accounts are scattered over multiple trading platforms and hence the the product will require integration with major trading platforms: Zerodha, AngelOne and Groww . The integration will invlove automating Login via  selenimum or OS level utility like xdotool and then filling in 2FA token generated from a key via python utility. Then once the login is handled separately for all the trading platfroms, we need to integrate their following API's: Zerodha( https://kite.trade/docs/connect/v3/ ), AngelOne ( http://smartapi.angelbroking.com/docs ) & Groww( https://groww.in/trade-api/docs ) to fetch profile, holdings, open positions, available margins, manage single & basket orders, live marketwatch, historical data etc.
+2. Features: In the first iteration end user will interact with the product using terminal tasks(continous running & finishable both). Tasks will be added for following features: a) Display orders, open positions, holdings, margin availability for all the users on a single screen. b) To utilize unused pledged margins for all the accounts sell deep OTM strangles in the current weekly expiry for Nifty & Sensex indexes. Also since margin requirements increase on the expiry day, auto adjust the expiry positions to ensure margin utilization is within limit. c) To utilize available cash component iterate through the marketwatch  of g-securities and provide a suitable candidate that is available at discount and also has a very thin bid-ask spread and once available create a limit buy order as per the current spread. d) ability to onboard new people by providing their creds & 2fa keys.
+
+There is a never ending lists of features that i need to automate but above ones are the most immediate and showstoppers that i need to put in like right away.
+
+Since this is financial product and requires extremely high level of accuracy , all the components needs to be covered with unit & integration tests.   
